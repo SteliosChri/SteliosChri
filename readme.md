@@ -47,3 +47,11 @@
 ## 🚀 What I'm working on
 - 🔲 Desktop tools for pest control workflows (QR codes, client documents)
 - 🚜 Ideas where agriculture meets technology
+
+
+## 📫 Get in touch
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/stelios-christopoulos-997b17229)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:stchristoagro@gmail.com)
+
+📍 Athens, Greece
