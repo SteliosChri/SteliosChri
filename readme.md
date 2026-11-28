@@ -54,6 +54,13 @@
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SteliosChri&layout=compact)
 
+## 🐍 My contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SteliosChri/SteliosChri/output/github-snake-dark.svg">
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/SteliosChri/SteliosChri/output/github-snake.svg">
+</picture>
+
 ## 📫 Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/stelios-christopoulos-997b17229)
