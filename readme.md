@@ -1,10 +1,12 @@
 # Hi, I'm Stelios 👋
 
-🌾 Agronomist from Athens, Greece, now learning Data Science and building my own tools.
+🌾 Agronomist from Athens, Greece, currently learning Data Science and building my own tools.
+
+> 🎓 **Currently studying:** Data Science Bootcamp at **Big Blue Data Academy** (in progress, until spring 2027)
 
 ## 🙋‍♂️ About me
 - 🌱 BSc in Agriculture (AUTH), MSc in Plant Breeding (Agricultural University of Athens)
-- 📊 Attending the Data Science Bootcamp at Big Blue Data Academy
+- 📚 Still learning: building my skills step by step through the bootcamp
 - 🐜 Currently working in pest control services
 - 🗣️ Greek (native), English (C2), German (B1)
 
