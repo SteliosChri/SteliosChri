@@ -45,14 +45,12 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 
 ## 🚀 What I'm working on
-- 🔲 Desktop tools for pest control workflows (QR codes, client documents)
+- 🖥️ Desktop tools for pest control workflows (QR codes, client documents)
 - 🚜 Ideas where agriculture meets technology
 
 ## 📊 My GitHub activity
 
 ![Streak](https://streak-stats.demolab.com?user=SteliosChri&theme=default)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SteliosChri&layout=compact)
 
 ## 🐍 My contributions
 
